@@ -6,43 +6,7 @@
     <description>Naujienų kanalą pristato www.mandarinai.lt</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 29 Nov 2026 02:26:48 +0000</lastBuildDate>
-    <item>
-      <title>⚡️ Бєлгород під атакою БПЛА</title>
-      <link>https://www.mandarinai.lt/post/102726</link>
-      <description>⚡️ Бєлгород під атакою БПЛА</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-11-28_14-36-23.jpg" length="67822" type="image/jpeg"/>
-      <pubDate>Sat, 28 Nov 2026 14:36:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>🤬Реактивний шахед вибухнув пря</title>
-      <link>https://www.mandarinai.lt/post/102728</link>
-      <description>🤬Реактивний шахед вибухнув прямо у дворі багатоповерхівки в Києві</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-11-28_14-46-05.mp4" length="1930313" type="video/mp4"/>
-      <pubDate>Sat, 28 Nov 2026 14:46:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡️  ЗМІ заборонять публікувати</title>
-      <link>https://www.mandarinai.lt/post/102730</link>
-      <description>⚡️  ЗМІ заборонять публікувати інформацію про наслідки ударів по критичній інфраструктурі, — Зеленський
-ㅤ
-Президент підписав указ, який передбачає заборону на поширення інформації про руйнування об'єктів критичної інфраструктури та строки їх відновлення.
-ㅤ
-Також не можна буде публікувати дані про етапи й стан будівництва захисних споруд на таких об'єктах.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-11-28_16-44-41.jpg" length="92513" type="image/jpeg"/>
-      <pubDate>Sat, 28 Nov 2026 16:44:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>В окупованому Бердянську Сили </title>
-      <link>https://www.mandarinai.lt/post/102731</link>
-      <description>В окупованому Бердянську Сили оборони уразили центр  безпілотних технологій "Рубікон" російської армії.
-
-Знищено навчально-тренувальну базу для підготовки пілотів, місця розташування особового складу та зберігання безпілотників. Також підтверджено ураження представників керівного складу підрозділу.
-
-Попередньо, втрати противника можуть становити більше 30 загиблих та до 70 поранених.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-11-28_16-44-56.mp4" length="4063211" type="video/mp4"/>
-      <pubDate>Sat, 28 Nov 2026 16:44:56 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sun, 29 Nov 2026 10:50:21 +0000</lastBuildDate>
     <item>
       <title>🤦‍♂️  «111 ракет було запущено</title>
       <link>https://www.mandarinai.lt/post/102733</link>
@@ -96,6 +60,40 @@
 Схоже, русня знову вмикає ядерну лякачку</description>
       <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-11-28_21-30-29.mp4" length="3045804" type="video/mp4"/>
       <pubDate>Sat, 28 Nov 2026 21:30:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>💥🔥В російському Тольятті після</title>
+      <link>https://www.mandarinai.lt/post/102740</link>
+      <description>💥🔥В російському Тольятті після атаки пожежа на хімзаводі, задіяному у ВПК рф</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-11-29_05-13-27.jpg" length="157771" type="image/jpeg"/>
+      <pubDate>Sun, 29 Nov 2026 05:13:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>⚡️росія вночі атакувала Запорі</title>
+      <link>https://www.mandarinai.lt/post/102742</link>
+      <description>⚡️росія вночі атакувала Запоріжжя та Одесу: є загиблі та постраждалі
+
+У Запоріжжі внаслідок ворожої атаки загинула жінка. Ще двоє людей зазнали травм, серед них — 14-річна дівчина, яку врятували з-під завалів.
+
+В Одесі росіяни завдали удару по багатоповерховому будинку. Загинула жінка.</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-11-29_06-48-10.mp4" length="5738868" type="video/mp4"/>
+      <pubDate>Sun, 29 Nov 2026 06:48:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>❗️росія вдарила по підстанціях</title>
+      <link>https://www.mandarinai.lt/post/102744</link>
+      <description>❗️росія вдарила по підстанціях на Вінниччині, Кіровоградщині, Рівненщині, Харківщині та Одещині. На жаль, багато ударів і по житлових будинках, — Зеленський 
+
+росіяни намагаються скористатися наближенням холодів і атакувати енергетику та іншу критичну інфраструктуру. Протягом тижня армія путіна випустила по Україні понад 1960 ударних дронів, більше ніж 1600 КАБів і 8 ракет.</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-11-29_08-48-00.mp4" length="6666529" type="video/mp4"/>
+      <pubDate>Sun, 29 Nov 2026 08:48:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Рятувальники намагаються реані</title>
+      <link>https://www.mandarinai.lt/post/102745</link>
+      <description>Рятувальники намагаються реанімувати людину прямо на місці удару по будинку на Одещині</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/1708661857959923246.mp4" length="4830993" type="video/mp4"/>
+      <pubDate>Sun, 29 Nov 2026 09:14:45 +0000</pubDate>
     </item>
   </channel>
 </rss>
