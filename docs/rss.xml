@@ -6,7 +6,7 @@
     <description>Naujienų kanalą pristato www.mandarinai.lt</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 28 Nov 2026 21:21:54 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 02:26:48 +0000</lastBuildDate>
     <item>
       <title>⚡️ Бєлгород під атакою БПЛА</title>
       <link>https://www.mandarinai.lt/post/102726</link>
@@ -72,6 +72,30 @@
       <description>⚡️В Одесі пролунав вибух у районі ринку «7-й кілометр», на складах спалахнула пожежа</description>
       <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-11-28_19-15-43.mp4" length="725522" type="video/mp4"/>
       <pubDate>Sat, 28 Nov 2026 19:15:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>🤯  У Німеччині двійника Гітлер</title>
+      <link>https://www.mandarinai.lt/post/102738</link>
+      <description>🤯  У Німеччині двійника Гітлера засудили до 8 місяців умовно за прославляння нацистського диктатора, — Bild
+ㅤ
+Суд у Мюнстері визнав 58-річного громадянина Нідерландів Стефана Вейкампа винним у розпалюванні ворожнечі. Навіть під час засідання чоловік не приховував свого захоплення Гітлером.
+ㅤ
+Справу порушили через висловлювання Вейкампа у липні 2025 року. Тоді він називав нацистського диктатора «неперевершеним дивом світу», «блискучою особистістю» та «генієм».</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-11-28_21-26-53.jpg" length="78639" type="image/jpeg"/>
+      <pubDate>Sat, 28 Nov 2026 21:26:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>🥴росія здійснює демонстративне</title>
+      <link>https://www.mandarinai.lt/post/102739</link>
+      <description>🥴росія здійснює демонстративне переміщення стратегічних ядерних комплексів РС-24 «Ярс», — соцмережі
+
+Пускова установка російського комплексу РС-24 "Ярс", яку начебто то випадково зняли поблизу Барнаула в с. Бобрівка.
+
+Комплекс споряджається твердопаливними міжконтинентальними балістичними ракетами здатними нести ядерні заряди.
+
+Схоже, русня знову вмикає ядерну лякачку</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-11-28_21-30-29.mp4" length="3045804" type="video/mp4"/>
+      <pubDate>Sat, 28 Nov 2026 21:30:29 +0000</pubDate>
     </item>
   </channel>
 </rss>
