@@ -6,88 +6,115 @@
     <description>Naujienų kanalą pristato www.mandarinai.lt</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 09:55:22 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:07:11 +0000</lastBuildDate>
     <item>
-      <title>🛫 Повітряні Сили України вперш</title>
-      <link>https://www.mandarinai.lt/post/102765</link>
-      <description>🛫 Повітряні Сили України вперше показали шведський літак дальнього радіолокаційного виявлення і контролю SAAB 340 AEW&amp;C, - повний матеріал за посиланням https://m.youtube.com/watch?v=iybgObtAN6E&amp;ra=m</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/ДАЛІ_БАЧИТИ_І_БІЛЬШЕ_БАЧИТИ_Руслан_Гринчак_про_єдине_радіолокаційне.mov" length="3645246" type="video/mp4"/>
-      <pubDate>Sun, 29 Nov 2026 19:17:14 +0000</pubDate>
+      <title>⛽️ Заявлене, як ураження морсь</title>
+      <link>https://www.mandarinai.lt/post/102802</link>
+      <description>⛽️ Заявлене, як ураження морського безпілотника, який встановлював міни в Ормузькій протоці - чим менше там плаває таких безпілотних катерів, тим нижче в нас ціни на заправках</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/CENTCOM_заявил_об_уничтожении_в_Ормузском_проливе_беспилотного_судна.mp4" length="523157" type="video/mp4"/>
+      <pubDate>Mon, 30 Nov 2026 17:07:15 +0000</pubDate>
     </item>
     <item>
-      <title>В Татарстані приліт по одному </title>
-      <link>https://www.mandarinai.lt/post/102767</link>
-      <description>В Татарстані приліт по одному з найбільших нафтопереробних заводів росії</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/AQM_QFT9277y1lS3nQYj829eYPs5J8m2ezpDc13VZ09GvfMnX2fyal3K3LYnb6NZPQQXa5AO3.mp4" length="2808234" type="video/mp4"/>
-      <pubDate>Sun, 29 Nov 2026 21:14:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>🔥 Масштабна пожежа спалахнула </title>
-      <link>https://www.mandarinai.lt/post/102768</link>
-      <description>🔥 Масштабна пожежа спалахнула на заводі «Електротяжмаш-Привод» у Пермському краї рф
+      <title>Розвідка 210-го штурмового пол</title>
+      <link>https://www.mandarinai.lt/post/102803</link>
+      <description>Розвідка 210-го штурмового полку певний час вираховувала ворожу ДРГ в зруйнованому селі.
 
-Підприємство спеціалізується на виробництві силового електрообладнання для низки галузей, зокрема нафтогазової, атомної, енергетичної та металургійної.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-11-29_21-19-10.mp4" length="6091370" type="video/mp4"/>
-      <pubDate>Sun, 29 Nov 2026 21:19:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>Також хтось невдало покурив в </title>
-      <link>https://www.mandarinai.lt/post/102770</link>
-      <description>Також хтось невдало покурив в забороненому місці в підмосковних Хімках</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/#rek москва область город Химки.mp4" length="5992297" type="video/mp4"/>
-      <pubDate>Sun, 29 Nov 2026 22:16:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡️Шість людей отримали поранен</title>
-      <link>https://www.mandarinai.lt/post/102771</link>
-      <description>⚡️Шість людей отримали поранення внаслідок нічної атаки рф. Серед них – двоє дітей, - ОВА</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-11-30_04-38-19.jpg" length="186734" type="image/jpeg"/>
-      <pubDate>Mon, 30 Nov 2026 04:38:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>💥Ленінградська область під ата</title>
-      <link>https://www.mandarinai.lt/post/102772</link>
-      <description>💥Ленінградська область під атакою дронів</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-11-30_04-45-23.mp4" length="59148" type="video/mp4"/>
-      <pubDate>Mon, 30 Nov 2026 04:45:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>👌У проросійській Гагаузії пере</title>
-      <link>https://www.mandarinai.lt/post/102777</link>
-      <description>👌У проросійській Гагаузії переміг кандидат, який підтримує вступ Молдови до ЄС
+Коли весь загін окупантів нарешті зібрався в одній будівлі, безпілотники атакували противника. 
 
-Новим керівником автономного регіону став колишній генпрокурор Молдови Олександр Стояногло. У другому турі він набрав 58,7% голосів, а його суперник Федір Гагауз — 41,3%.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-11-30_08-26-03.jpg" length="38482" type="image/jpeg"/>
-      <pubDate>Mon, 30 Nov 2026 08:26:03 +0000</pubDate>
+Після цього загарбники спробували змінити позицію.
+
+Та другий удар поставив крапку в їхній операції. 
+
+Крім того, спалили склад боєприпасів та гармату противника.</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/-3184964563377701968.mp4" length="10582283" type="video/mp4"/>
+      <pubDate>Mon, 30 Nov 2026 17:32:03 +0000</pubDate>
     </item>
     <item>
-      <title>⚡️⚡️Нове просування Сил оборон</title>
-      <link>https://www.mandarinai.lt/post/102781</link>
-      <description>⚡️⚡️Нове просування Сил оборони на межі Дніпропетровської та Донецької областей, — DeepState.
+      <title>Із 55 стратегічних бомбардувал</title>
+      <link>https://www.mandarinai.lt/post/102804</link>
+      <description>Із 55 стратегічних бомбардувальників Ту-95МС, які мала росія до початку повномасштабної війни, зараз в експлуатації залишилися 24 літаки, - результати моніторингу, який провів OSINT-проєкт AviVector
 
-Полк «Скеля» звільнив Філію після трьох тижнів боїв на підступах до Новопавлівки
-​
-Бійці 425-го окремого штурмового полку «Скеля» повернули контроль над селом і прилеглими територіями на Дніпропетровщині. Російські війська намагалися закріпитися у Філії, щоб накопичити там сили для наступу на Новопавлівку</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-11-30_08-30-11.jpg" length="42171" type="image/jpeg"/>
-      <pubDate>Mon, 30 Nov 2026 08:30:11 +0000</pubDate>
+Згідно з аналізом знімків: 
+24 літаки є активними;
+7 перебувають у неактивному стані;
+12 виведені з експлуатації або стоять із знятими гвинтами. 
+
+Місцезнаходження 2 літаків невідоме.</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-11-30_17-44-35.jpg" length="214322" type="image/jpeg"/>
+      <pubDate>Mon, 30 Nov 2026 17:44:35 +0000</pubDate>
     </item>
     <item>
-      <title>❗️Мінкульт позбавив статусу кр</title>
-      <link>https://www.mandarinai.lt/post/102783</link>
-      <description>❗️Мінкульт позбавив статусу критично важливих «Українську правду», NV, «Океан Ельзи», «Бумбокс», «Без обмежень», «Другу Ріку», «Підпільний стендап», «Книгарню Є» та низку інших організацій, — ЗМІ 
+      <title>🇪🇺➡️ Європа найближчим часом п</title>
+      <link>https://www.mandarinai.lt/post/102805</link>
+      <description>🇪🇺➡️ Європа найближчим часом проведе окремі власні переговори з рф, - Арахамія 
 
-Відтепер вони не зможуть бронювати військовозобов’язаних працівників на підставі цього статусу. Раніше оформлені бронювання також анулюють.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-11-30_08-47-52.jpg" length="63081" type="image/jpeg"/>
-      <pubDate>Mon, 30 Nov 2026 08:47:52 +0000</pubDate>
+Перед наступною багатосторонньою зустріччю в Абу-Дабі європейські представники та росія поговорять в онлайн-режимі. 
+
+Тільки після цієї розмови сторони зможуть визначити дату нового раунду перемовин. </description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-11-30_17-54-22.jpg" length="101359" type="image/jpeg"/>
+      <pubDate>Mon, 30 Nov 2026 17:54:22 +0000</pubDate>
     </item>
     <item>
-      <title>❌Естонія повністю закрила авто</title>
-      <link>https://www.mandarinai.lt/post/102784</link>
-      <description>❌Естонія повністю закрила автомобільні пункти пропуску на кордоні з рф
+      <title>⚡️ Вперше від початку повномас</title>
+      <link>https://www.mandarinai.lt/post/102807</link>
+      <description>⚡️ Вперше від початку повномасштабної війни до України прибув головнокомандувач американськими військами в Європі генерал Алексус Гринкевич, - на зустрічі із Зеленським обговорювали гарантії безпеки.</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-11-30_19-21-10.jpg" length="21748" type="image/jpeg"/>
+      <pubDate>Mon, 30 Nov 2026 19:21:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>❗️ В парламент внесено законоп</title>
+      <link>https://www.mandarinai.lt/post/102810</link>
+      <description>❗️ В парламент внесено законопроєкт про нове Командування далекобійного (глобального) впливу Збройних Сил України, яким буде регламентовано правові аспекти його діяльності</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-11-30_20-44-17.jpg" length="92142" type="image/jpeg"/>
+      <pubDate>Mon, 30 Nov 2026 20:44:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>⚡️ Противник скинув 9 бомб на </title>
+      <link>https://www.mandarinai.lt/post/102811</link>
+      <description>⚡️ Противник скинув 9 бомб на Ізюм, постраждала дитина, яка отримала гострий стрес</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-11-30_20-48-09.jpg" length="108018" type="image/jpeg"/>
+      <pubDate>Mon, 30 Nov 2026 20:48:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Хімічна зброя застосовується р</title>
+      <link>https://www.mandarinai.lt/post/102812</link>
+      <description>Хімічна зброя застосовується росією в бойових діях, - МЗС
 
-У МЗС країни пояснили, що для більшості росіян кордон був закритий ще з 2022 року. Останньою краплею стали спроби диверсій, зокрема, на заводі з виробництва дронів під Таллінном, — пишуть медіа.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-11-30_08-56-30.mp4" length="8468560" type="video/mp4"/>
-      <pubDate>Mon, 30 Nov 2026 08:56:30 +0000</pubDate>
+З 2023-го року росіяни  14189 разів застосували хімічні боєприпаси проти України
+ㅤ
+По медичну допомогу із симптомами отруєння різного ступеня тяжкості звернулися 3664 військовослужбовці Сил оборони.
+ㅤ</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-11-30_21-16-09.jpg" length="75340" type="image/jpeg"/>
+      <pubDate>Mon, 30 Nov 2026 21:16:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>🔥 Гауляйтер окупованої Каховки</title>
+      <link>https://www.mandarinai.lt/post/102813</link>
+      <description>🔥 Гауляйтер окупованої Каховки перебуває в реанімації через атаку ЗСУ, — росЗМІ</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-11-30_21-18-10.jpg" length="12687" type="image/jpeg"/>
+      <pubDate>Mon, 30 Nov 2026 21:18:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>⚡️ Кордон росії з Естонією щой</title>
+      <link>https://www.mandarinai.lt/post/102815</link>
+      <description>⚡️ Кордон росії з Естонією щойно закрили повністю, - місцеві ЗМІ</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-11-30_21-18-20.jpg" length="106811" type="image/jpeg"/>
+      <pubDate>Mon, 30 Nov 2026 21:18:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Атака на «тіньовий флот»:  рос</title>
+      <link>https://www.mandarinai.lt/post/102816</link>
+      <description>Атака на «тіньовий флот»:  російське судно «Baltic Leader», імовірно, затонуло поблизу в Середземному морі після атаки безпілотних апаратів.
+
+Інцидент стався 11 листопада приблизно за 180 км на північ від єгипетського Ель-Аламейна.
+
+Балкер «Napa» врятував 15 моряків із «Baltic Leader» і наступного дня висадив їх в Єгипті.
+
+США, ЄС та Україна запровадили санкції проти компанії-власника та судна за участь у перевезенні озброєння.
+
+У 2024 році судно курсувало на лінії Новоросійськ — сирійський Тартус разом із суднами «Sparta IV» та «Lady Mariia» для перевезення зброї, а наприкінці 2024 і на початку 2025 року брало участь в операції з вивезення  звідти російських військ і техніки.</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/🚀Ukraine_Sinks_Russian_Weapons_Carrying_Vessel_in_the_Mediterranean.mp4" length="1364024" type="video/mp4"/>
+      <pubDate>Mon, 30 Nov 2026 21:46:56 +0000</pubDate>
     </item>
   </channel>
 </rss>
