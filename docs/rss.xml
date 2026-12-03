@@ -6,79 +6,87 @@
     <description>Naujienų kanalą pristato www.mandarinai.lt</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 10:08:32 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:35:10 +0000</lastBuildDate>
     <item>
-      <title>⚡️В Одесі внаслідок російської</title>
-      <link>https://www.mandarinai.lt/post/102878</link>
-      <description>⚡️В Одесі внаслідок російської атаки пошкоджено склад із продуктами харчування та побутовою хімією, — ОВА
-
-На об’єкті спалахнула масштабна пожежа, яку вже ліквідували.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-12-02_06-53-48.jpg" length="91296" type="image/jpeg"/>
-      <pubDate>Wed, 02 Dec 2026 06:53:48 +0000</pubDate>
+      <title>⚡️ Відчайдухи з 3-го полку ССО</title>
+      <link>https://www.mandarinai.lt/post/102944</link>
+      <description>⚡️ Відчайдухи з 3-го полку ССО на Донеччині встановили контроль над висотою, яка має важливе оперативно-тактичне значення</description>
+      <pubDate>Thu, 03 Dec 2026 09:36:42 +0000</pubDate>
     </item>
     <item>
-      <title>🔥ССО взяли під контроль страте</title>
-      <link>https://www.mandarinai.lt/post/102879</link>
-      <description>🔥ССО взяли під контроль стратегічну висоту на Донеччині
+      <title>Лікар Вʼячеслав кинувся до пон</title>
+      <link>https://www.mandarinai.lt/post/102946</link>
+      <description>Лікар Вʼячеслав кинувся до понівеченого «Епіцентру» на Почайні, щоб допомагати пораненим.
 
-Оператори 3-го полку Сил спеціальних операцій виявили укріплені позиції росіян на підвищенні місцевості та атакували їх ударними дронами.
+Медик повертався додому після нічного чергування повз «Епіцентр» як раз, коли по ньому вдарили російські тварі, - він не міг залишатися байдужим, коли була потрібна допомога. 
 
-Унаслідок ударів противник зазнав значних втрат, а його укріплення були знищені. Після цього українські військові провели розвідку та зачистку можливих місць скупчення російської піхоти.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-12-02_06-58-36.mp4" length="7374344" type="video/mp4"/>
-      <pubDate>Wed, 02 Dec 2026 06:58:36 +0000</pubDate>
+Україна неодмінно подолає російське зло, адже українці просто неймовірні люди.
+
+🎥 «Deutsche Welle»
+https://t.me/dw_ukraina</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/2a051457-16d1-4b71-8eca-d96983cc80cc.mp4" length="8608713" type="video/mp4"/>
+      <pubDate>Thu, 03 Dec 2026 10:11:28 +0000</pubDate>
     </item>
     <item>
-      <title>⚡️  росія оголосила понад 56 т</title>
-      <link>https://www.mandarinai.lt/post/102880</link>
-      <description>⚡️  росія оголосила понад 56 тисяч об’єктів нерухомості на ТОТ України «безхазяйними», щоб привласнити їх, — ООН
+      <title>💥В Донецьку атаковані військов</title>
+      <link>https://www.mandarinai.lt/post/102950</link>
+      <description>💥В Донецьку атаковані військові об'єкти окупантів</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-12-03_10-29-53.mp4" length="547450" type="video/mp4"/>
+      <pubDate>Thu, 03 Dec 2026 10:29:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Кацапські тварі 2 грудня вбили</title>
+      <link>https://www.mandarinai.lt/post/102951</link>
+      <description>Кацапські тварі 2 грудня вбили архітекторку, волонтерку та активістку Дарину Недозим і її доньку Руслану. 
+
+Вони загинули внаслідок атаки дрона поблизу Медичної бібліотеки в центрі столиці.
+
+Про це у своєму Facebook повідомив волонтер Віталій Селик.
+
+Дарина Недозим активно займалася захистом історичної спадщини Києва. 
+
+Глибокі співчуття рідним і близьким усіх загиблих внаслідок російських ударів</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-12-03_10-53-56.jpg" length="107709" type="image/jpeg"/>
+      <pubDate>Thu, 03 Dec 2026 10:53:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Тридцять вісім конгресменів СШ</title>
+      <link>https://www.mandarinai.lt/post/102952</link>
+      <description>Тридцять вісім конгресменів США закликають усунути Віткоффа від переговорів щодо завершення війни в Україні
 ㅤ
-Станом на кінець листопада окупанти вже конфіскували щонайменше 6,5 тисячі будинків. Щоб зберегти право власності, українців змушують особисто приїхати на окуповану територію, отримати російський паспорт і протягом 30 днів надати документи на житло.
+У спільному листі до Дональда Трампа та Марко Рубіо 37 демократів і 1 республіканець звинуватили спецпосланця у поступках кремлю, конфлікті інтересів та відстороненні професійних дипломатів від переговорного процесу.
 ㅤ
-Багато власників, які виїхали з окупації, не мають змоги повернутися. Водночас оскаржити конфіскацію нерухомості з-за кордону практично неможливо.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-12-02_07-07-12.jpg" length="214930" type="image/jpeg"/>
-      <pubDate>Wed, 02 Dec 2026 07:07:12 +0000</pubDate>
+Замість нього конгресмени пропонують залучити до переговорів досвідченого дипломата та американських фахівців.</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-12-03_10-57-56.jpg" length="11929" type="image/jpeg"/>
+      <pubDate>Thu, 03 Dec 2026 10:57:56 +0000</pubDate>
     </item>
     <item>
-      <title>💥🔥На сухопутному маршруті русн</title>
-      <link>https://www.mandarinai.lt/post/102881</link>
-      <description>💥🔥На сухопутному маршруті русні до окупованого Криму все стабільно.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-12-02_07-10-08.jpg" length="31447" type="image/jpeg"/>
-      <pubDate>Wed, 02 Dec 2026 07:10:08 +0000</pubDate>
+      <title>🤡Калінінградська область запас</title>
+      <link>https://www.mandarinai.lt/post/102954</link>
+      <description>🤡Калінінградська область запаслася ліками й усім необхідним на випадок блокади, — віцепрем’єрка рф голікова</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-12-03_11-38-22.jpg" length="68787" type="image/jpeg"/>
+      <pubDate>Thu, 03 Dec 2026 11:38:22 +0000</pubDate>
     </item>
     <item>
-      <title>💥🔥Вночі атаковано Тамбовський </title>
-      <link>https://www.mandarinai.lt/post/102883</link>
-      <description>💥🔥Вночі атаковано Тамбовський пороховий завод, який виробляє компоненти для  боєприпасів, підстанцію у Черкеську та порт "Азов" у Ростовській області</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-12-02_07-32-47.jpg" length="152987" type="image/jpeg"/>
-      <pubDate>Wed, 02 Dec 2026 07:32:47 +0000</pubDate>
+      <title>92-а бригада красиво збила вор</title>
+      <link>https://www.mandarinai.lt/post/102955</link>
+      <description>92-а бригада красиво збила ворожий БПЛА зі «Стріли-10»</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/-5373867467821798430.mp4" length="8297829" type="video/mp4"/>
+      <pubDate>Thu, 03 Dec 2026 11:38:36 +0000</pubDate>
     </item>
     <item>
-      <title>⚡️рф вдарила "бандероллю" по а</title>
-      <link>https://www.mandarinai.lt/post/102887</link>
-      <description>⚡️рф вдарила "бандероллю" по автовокзалу у Харкові. Уже 6 загиблих, є поранені, – мер.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-12-02_08-23-36.jpg" length="55941" type="image/jpeg"/>
-      <pubDate>Wed, 02 Dec 2026 08:23:36 +0000</pubDate>
+      <title>🤬Момент сьогоднішнього прильот</title>
+      <link>https://www.mandarinai.lt/post/102956</link>
+      <description>🤬Момент сьогоднішнього прильоту поблизу "Епіцентру" на Почайні в Києві.</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-12-03_11-40-33.mp4" length="931329" type="video/mp4"/>
+      <pubDate>Thu, 03 Dec 2026 11:40:33 +0000</pubDate>
     </item>
     <item>
-      <title>🔴Ця адміністрація з першого дн</title>
-      <link>https://www.mandarinai.lt/post/102888</link>
-      <description>🔴Ця адміністрація з першого дня зраджує українців. Вона підтримує росію і тому не надає Україні ракети-перехоплювачі», — сенатор-демократ Кріс Ван Голлен після брифінгу у Сенаті США з Кушнером та Віткоффом.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-12-02_08-26-53.mp4" length="3189406" type="video/mp4"/>
-      <pubDate>Wed, 02 Dec 2026 08:26:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡️Тіла людей лежать біля понів</title>
-      <link>https://www.mandarinai.lt/post/102889</link>
-      <description>⚡️Тіла людей лежать біля понівечених автобусів — жахливі кадри з місця удару в Харкові.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-12-02_08-44-31.mp4" length="556072" type="video/mp4"/>
-      <pubDate>Wed, 02 Dec 2026 08:44:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Офіційний сайт київського ДТЕК</title>
-      <link>https://www.mandarinai.lt/post/102890</link>
-      <description>Офіційний сайт київського ДТЕК зламали: там з'явилося стороннє зображення з написом російською мовою.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-12-02_10-00-38.jpg" length="63714" type="image/jpeg"/>
-      <pubDate>Wed, 02 Dec 2026 10:00:38 +0000</pubDate>
+      <title>В Чабанах під Києвом, де сього</title>
+      <link>https://www.mandarinai.lt/post/102957</link>
+      <description>В Чабанах під Києвом, де сьогодні був приліт, загинула жінка, є поранені</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/-3921456565671926953.mp4" length="1440320" type="video/mp4"/>
+      <pubDate>Thu, 03 Dec 2026 11:44:23 +0000</pubDate>
     </item>
   </channel>
 </rss>
