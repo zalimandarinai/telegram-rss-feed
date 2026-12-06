@@ -6,31 +6,7 @@
     <description>Naujienų kanalą pristato www.mandarinai.lt</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 22:28:29 +0000</lastBuildDate>
-    <item>
-      <title>⚡️ТЕРМІНОВИЙ ЗБІР⚡️
-
-Холоднояр</title>
-      <link>https://www.mandarinai.lt/post/103084</link>
-      <description>⚡️ТЕРМІНОВИЙ ЗБІР⚡️
-
-Холодноярівцям на Краматорському напрямку КРИТИЧНО необхідний пікап! ДУЖЕ ПРОШУ ДОЛУЧИТИСЬ! 
-
-🎯Ціль: 354 000.00 ₴
-
-ЗБІР ЗАКРИТО! ДЯКУЮ ВСІМ, ХТО ДОЛУЧИВСЯ 
-
-ВИСТОЇМО ТІЛЬКИ РАЗОМ!</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-12-05_13-14-18.mp4" length="1422605" type="video/mp4"/>
-      <pubDate>Sat, 05 Dec 2026 13:14:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Супутникові дані підтвердили в</title>
-      <link>https://www.mandarinai.lt/post/103085</link>
-      <description>Супутникові дані підтвердили втрату росією на аеродромі «Саваслейка» внаслідок ураження ангарів 25 листопада трьох МиГ-31 одного Су-34, ще один Су-34 зазнав пошкоджень.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-12-05_14-40-28.jpg" length="136662" type="image/jpeg"/>
-      <pubDate>Sat, 05 Dec 2026 14:40:28 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sun, 06 Dec 2026 03:25:24 +0000</lastBuildDate>
     <item>
       <title>В Мелітополі пенсіонерку з оку</title>
       <link>https://www.mandarinai.lt/post/103088</link>
@@ -88,6 +64,13 @@
       <description>⚡️ Вдалося знищити 2 танки та завдати ударів по ще 4 танках, а також було ураження 4 автомобілів та ББМ «Тигр», - підрозділ «Lasar’s Group» НГУ завершив другий етап своєї ударної операції в Запорізькій області</description>
       <enclosure url="https://storage.googleapis.com/telegram-media-storage/5448860601758813920.mp4" length="17021196" type="video/mp4"/>
       <pubDate>Sat, 05 Dec 2026 21:30:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>💥Триває атака по хімзаводу в Р</title>
+      <link>https://www.mandarinai.lt/post/103099</link>
+      <description>💥Триває атака по хімзаводу в Редкіно Тверської області.</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-12-05_23-50-44.mp4" length="454881" type="video/mp4"/>
+      <pubDate>Sat, 05 Dec 2026 23:50:44 +0000</pubDate>
     </item>
   </channel>
 </rss>
