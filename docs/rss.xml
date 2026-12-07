@@ -6,23 +6,7 @@
     <description>Naujienų kanalą pristato www.mandarinai.lt</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 20:48:28 +0000</lastBuildDate>
-    <item>
-      <title>🇰🇵 Вкрадених українських дітей</title>
-      <link>https://www.mandarinai.lt/post/103112</link>
-      <description>🇰🇵 Вкрадених українських дітей з окупованих територій віком з 12 до 17 росія відправляла до Північної Кореї, де в таборі Сонговон їх намагалися перевиховувати північнокорейські та російські «педагоги», - The Wall Street Journal</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-12-06_13-56-36.jpg" length="116219" type="image/jpeg"/>
-      <pubDate>Sun, 06 Dec 2026 13:56:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>🇺🇦🇩🇪 Апарат військового аташе </title>
-      <link>https://www.mandarinai.lt/post/103113</link>
-      <description>🇺🇦🇩🇪 Апарат військового аташе посольства Німеччини в Україні очолить бригадний генерал Ульріх Майфельд.
-
-Як відзначають дипломати, вперше в історії ним керуватиме військовий такого високого рангу.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-12-06_14-39-01.mp4" length="2431202" type="video/mp4"/>
-      <pubDate>Sun, 06 Dec 2026 14:39:01 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 07 Dec 2026 02:15:37 +0000</lastBuildDate>
     <item>
       <title>Кацапи в Прилуках на Чернігівщ</title>
       <link>https://www.mandarinai.lt/post/103114</link>
@@ -113,11 +97,11 @@
 
 Українські льотчики навчилися збивати безпілотники з авіаційної гармати навіть вночі та в умовах дефіциту боєприпасів, використовуючи, зокрема, навчальні снаряди.
 
-«Ми навіть не навчаємо таких стрільб. Цей хлопець – снайпер», – прокоментував відео роботи українського пілота колишній пілот F-16 ВПС США та астронавт Террі Віртс.
+«Ми навіть не навчаємо такої техніки стрільби. Цей хлопець снайпер», – прокоментував відео роботи українського пілота колишній пілот F-16 ВПС США та астронавт Террі Віртс.
 
 При цьому, знищення реактивного «шахеда» за допомогою авіаційної гармати обходиться лише в кілька тисяч доларів, що значно дешевше, ніж використання зенітних ракет.
 
-За інформацією видання, зараз Україна має приблизно 50 винищувачів F-16, однак їх точна кількість засекречена.</description>
+За інформацією видання, зараз Україна має приблизно 50 винищувачів F-16, однак їхня точна кількість засекречена.</description>
       <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-12-06_20-01-27.jpg" length="53821" type="image/jpeg"/>
       <pubDate>Sun, 06 Dec 2026 20:01:27 +0000</pubDate>
     </item>
@@ -138,6 +122,13 @@
 🎥 За посиланням матеріал про три наступи, які Україна провела одночасно, звільнивши більш, ніж 1200 км² території https://m.youtube.com/watch?v=2bH5gnghGqU&amp;ra=m</description>
       <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-12-06_20-17-46.jpg" length="61041" type="image/jpeg"/>
       <pubDate>Sun, 06 Dec 2026 20:17:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>Безпілотник типу «шахед» влуча</title>
+      <link>https://www.mandarinai.lt/post/103126</link>
+      <description>Безпілотник типу «шахед» влучає в хмарочос Faisaliah Tower в центрі Ріяда, столиці Саудівської Аравії</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/متداول_لحظة_وصول_اليمني_للبرج_الفيصلي_في_العاصمه_السعودية_الرياض.mp4" length="712928" type="video/mp4"/>
+      <pubDate>Sun, 06 Dec 2026 23:14:23 +0000</pubDate>
     </item>
   </channel>
 </rss>
