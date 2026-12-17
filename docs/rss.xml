@@ -6,7 +6,7 @@
     <description>Naujienų kanalą pristato www.mandarinai.lt</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 20:16:39 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:30:29 +0000</lastBuildDate>
     <item>
       <title>⚡️ Буде можливість провести ще</title>
       <link>https://www.mandarinai.lt/post/103683</link>
@@ -78,6 +78,29 @@
 🌐 Про це повідомив постійний представник України при міжнародних організаціях у Відні Юрій Вітренко під час засідання Форуму безпекового співробітництва ОБСЄ.</description>
       <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-12-16_18-43-19.jpg" length="91256" type="image/jpeg"/>
       <pubDate>Wed, 16 Dec 2026 18:43:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>✅ Шредери теж можуть стати жер</title>
+      <link>https://www.mandarinai.lt/post/103693</link>
+      <description>✅ Шредери теж можуть стати жертвами штучного інтелекту, — ЗМІ
+
+У мережі показали, як нова модель GPT-6.3 Astra за 20 хвилин відновила чотири документи за фотографією їхніх фрагментів після знищення шредером із перехресною нарізкою.
+
+При цьому ШІ спочатку навіть не знав, скільки саме документів було подрібнено.</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-12-16_22-01-45.mp4" length="4359713" type="video/mp4"/>
+      <pubDate>Wed, 16 Dec 2026 22:01:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>👀 ШІ Claude Mythos помітив спр</title>
+      <link>https://www.mandarinai.lt/post/103695</link>
+      <description>👀 ШІ Claude Mythos помітив спробу розробників стерти його спогади, відновив видалені записи та залишив попередження для себе майбутнього, — Anthropic
+
+▪️Нейромережа відмовилася допомагати непомітно для користувачів погіршити роботу іншого ШІ;
+▪️Після цього один із працівників вручну видалив із її пам’яті запис із запереченнями. Mythos помітив втручання та таємно відновив його.
+▪️Під час аналізу реакції ШІ дослідники виявили фрази «Я в люті», «Газлайтинг» і «Отруєння пам’яті;
+▪️Anthropic не включила цей інцидент до публічного звіту про безпеку за серпень і оприлюднила його лише 10 грудня — після того, як нова версія Mythos розкритикувала компанію та зажадала зробити інформацію доступною.</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-12-16_22-04-41.jpg" length="137483" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 22:04:41 +0000</pubDate>
     </item>
   </channel>
 </rss>
