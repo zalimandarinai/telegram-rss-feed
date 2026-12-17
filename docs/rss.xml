@@ -6,67 +6,7 @@
     <description>Naujienų kanalą pristato www.mandarinai.lt</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 14:52:08 +0000</lastBuildDate>
-    <item>
-      <title>💬 «Одного дня все повернеться </title>
-      <link>https://www.mandarinai.lt/post/103729</link>
-      <description>💬 «Одного дня все повернеться проти Москви», - французька «Liberation» розмістила на першій сторінці фото і цитату командувача ДШВ Олега Апостола. 
-
-➡️ Захід цікавиться українськими наступальними операціями, зокрема, операцією «Кит», яку провели десантники.
-
-✅ Адже є велика ймовірність, що темп наступів, які зараз веде Україна, призведе до корінного перелому у війні, а у віддаленій перспективі - до стратегічної поразки росії.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-12-17_09-50-20.jpg" length="150856" type="image/jpeg"/>
-      <pubDate>Thu, 17 Dec 2026 09:50:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>💥Момент перехоплення ракети «Г</title>
-      <link>https://www.mandarinai.lt/post/103730</link>
-      <description>💥Момент перехоплення ракети «Герань-5 К5-К» українським дроном-перехоплювачем</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-12-17_11-09-12.mp4" length="346700" type="video/mp4"/>
-      <pubDate>Thu, 17 Dec 2026 11:09:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>СБУ викрила російського інформ</title>
-      <link>https://www.mandarinai.lt/post/103731</link>
-      <description>СБУ викрила російського інформатора в одному зі штурмових полків в Харківській області 
-
-Він служив водієм взводу безпілотних систем.
-
-На замовлення російських кураторів зрадник наводив ворожий вогонь на позиції свого полку та суміжних підрозділів.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-12-17_11-15-56.jpg" length="104036" type="image/jpeg"/>
-      <pubDate>Thu, 17 Dec 2026 11:15:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>Трамп наклав вето на законопро</title>
-      <link>https://www.mandarinai.lt/post/103732</link>
-      <description>Трамп наклав вето на законопроект щодо публікації нових матеріалів у справі Епштейна
-
-Характерно, що він скористався правом вето за 20 хвилин до того, як за документ збирались голосувати в Конгресі США.
-
-Палата представників планує сьогодні проголосувати за скасування вето, сенатори пообіцяли зробити те ж саме.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/ScreenRecording_12-17-2026 13-25-06_1.mp4" length="6001325" type="video/mp4"/>
-      <pubDate>Thu, 17 Dec 2026 11:29:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>⛽️ Удар по двох установках пер</title>
-      <link>https://www.mandarinai.lt/post/103733</link>
-      <description>⛽️ Удар по двох установках первинної переробки нафти Рязанського НПЗ підтвердив Генштаб</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-12-17_11-38-55.jpg" length="115168" type="image/jpeg"/>
-      <pubDate>Thu, 17 Dec 2026 11:38:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>🔴 «Усі, хто хотів виїхати, вже</title>
-      <link>https://www.mandarinai.lt/post/103735</link>
-      <description>🔴 «Усі, хто хотів виїхати, вже виїхали»: демографиня Лібанова пояснила, чому населення України продовжить скорочуватися
-ㅤ
-За словами директорки Інституту демографії Елли Лібанової, нині масштаби еміграції незначні, а підстав очікувати зростання народжуваності немає.
-ㅤ
-На смертність впливають не лише бойові дії та обстріли, а й тривалий стрес, загострення хронічних захворювань і обмежений доступ до медичної допомоги.
-ㅤ
-Водночас вступ України до ЄС може спричинити нову хвилю еміграції. Лібанова нагадала, що після переїзду до Польщі у 2022 році частина українців згодом перебралася до Німеччини та Нідерландів через вищий рівень соціальної підтримки.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-12-17_12-48-35.mp4" length="18351459" type="video/mp4"/>
-      <pubDate>Thu, 17 Dec 2026 12:48:35 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 17 Dec 2026 19:30:44 +0000</lastBuildDate>
     <item>
       <title>❗️ Захопили в полон колишнього</title>
       <link>https://www.mandarinai.lt/post/103736</link>
@@ -104,9 +44,51 @@
       <link>https://www.mandarinai.lt/post/103743</link>
       <description>🤡ми так і подумалі
 
-А ще путлєр увімкнув лякачку, що росія та Білорусь готують масштабні військові навчання «Щит Союзу» у 2027 році</description>
+А ще путлєр увімкнув лякачку, що росія та Білорусь готують масштабні військові навчання «Щит Союзу» у 2027 році
+
+Нагадаємо, що перед повномасштабним вторгненням в Україну росія використовувала військові навчання як офіційне «пояснення» концентрації військ біля українських кордонів</description>
       <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-12-17_14-47-22.jpg" length="44499" type="image/jpeg"/>
       <pubDate>Thu, 17 Dec 2026 14:47:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>🤡🔴Ми нє собираемся нападать на</title>
+      <link>https://www.mandarinai.lt/post/103744</link>
+      <description>🤡🔴Ми нє собираемся нападать на НАТО. Ето брєд, - путін
+
+Майже те саме, про вторгнення в Україну говорили в Кремлі перед початком великої війни</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-12-17_14-57-01.mp4" length="3598755" type="video/mp4"/>
+      <pubDate>Thu, 17 Dec 2026 14:57:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>🤷‍♂️ Улюблений ресурс «хороших</title>
+      <link>https://www.mandarinai.lt/post/103745</link>
+      <description>🤷‍♂️ Улюблений ресурс «хороших русскіх» ставить знак рівності між 1002 українцями, які захищали Батьківщину, а потім пройшли через тортури та голод, і 1002 росіянами, які за гроші пішли «постріляти хохлів», а в таборі отримували якісне харчування та постійний медичний догляд.</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-12-17_16-07-20.jpg" length="125627" type="image/jpeg"/>
+      <pubDate>Thu, 17 Dec 2026 16:07:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Допомагали обходити санкції: з</title>
+      <link>https://www.mandarinai.lt/post/103746</link>
+      <description>Допомагали обходити санкції: з пʼяти країн пальне надходило до росії, - СЗР
+
+Речник МЗС Георгій Тихий оприлюднив інформацію розвідки про те, що Туреччина, Індія, Марокко, Єгипет та Сінгапур постачали пальне до Росії в обхід санкцій. 
+
+Для цих перевезень використовували вісім танкерів.
+
+Потреба Росії в імпорті пального зросла після серії ударів по її нафтопереробних заводах, що спричинило дефіцит бензину на внутрішньому ринку. 
+
+У відповідь на такі схеми ЄС!в межах 22-го пакету санкцій запровадив нові критерії, які дозволяють блокувати судна, залучені саме до ввезення нафтопродуктів до росії.</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/-1756128624709164539.mp4" length="30742112" type="video/mp4"/>
+      <pubDate>Thu, 17 Dec 2026 16:40:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>🤬Для жителів прифронтових міст</title>
+      <link>https://www.mandarinai.lt/post/103748</link>
+      <description>🤬Для жителів прифронтових міст зʼявилася нова смертельна небезпека - беззвучні FPV-дрони вбивають цивільних, підлітаючи непомітно 
+
+Через особливості конструкції з крилом дрони можуть рухатися майже безшумно на низьких обертах гвинтів. Дальність польоту – до 50 км.</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-12-17_17-40-26.mp4" length="229350" type="video/mp4"/>
+      <pubDate>Thu, 17 Dec 2026 17:40:26 +0000</pubDate>
     </item>
   </channel>
 </rss>
