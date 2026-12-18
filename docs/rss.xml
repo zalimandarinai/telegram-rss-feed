@@ -6,36 +6,7 @@
     <description>Naujienų kanalą pristato www.mandarinai.lt</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 19:56:17 +0000</lastBuildDate>
-    <item>
-      <title>🔥 Авіація Повітряних сил знищи</title>
-      <link>https://www.mandarinai.lt/post/103791</link>
-      <description>🔥 Авіація Повітряних сил знищила командний пункт та укриття зі скупченням російських штурмовиків на півдні
-
-В операційній зоні угруповання "Південь" аеророзвідка зафіксувала групу окупантів, які прибули на автомобілі до замаскованого бліндажа. Після виявлення цілі по ній завдав удару український винищувач.
-
-Унаслідок потужних вибухів та подальшої детонації вороже укриття разом із командним пунктом і особовим складом противника було знищено.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-12-18_13-51-12.mp4" length="18107572" type="video/mp4"/>
-      <pubDate>Fri, 18 Dec 2026 13:51:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>«Термінатор» став «Спиридоном»</title>
-      <link>https://www.mandarinai.lt/post/103792</link>
-      <description>«Термінатор» став «Спиридоном»: російське міноборони отримало партію бойової машини підтримки танків. 
-
-Чимало таких машин, які раніше називались «Термінатор», були спалені українськими військовими.
-
-Невідомо, чи продовжить «Уралвагонзавод» постачати такі машини в наступному році.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/1526559409225258722.mp4" length="4574759" type="video/mp4"/>
-      <pubDate>Fri, 18 Dec 2026 14:59:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡️росіяни вдарили по школі в К</title>
-      <link>https://www.mandarinai.lt/post/103793</link>
-      <description>⚡️росіяни вдарили по школі в Крижополі на Вінниччині</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-12-18_15-20-12.mp4" length="643120" type="video/mp4"/>
-      <pubDate>Fri, 18 Dec 2026 15:20:12 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 18 Dec 2026 23:23:49 +0000</lastBuildDate>
     <item>
       <title>💥Сили оборони уразили військов</title>
       <link>https://www.mandarinai.lt/post/103795</link>
@@ -103,6 +74,13 @@
 Це один із великих НПЗ на півдні росії, проєктна потужність — близько 6,6 млн тонн нафти на рік.</description>
       <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-12-18_19-52-06.mp4" length="820159" type="video/mp4"/>
       <pubDate>Fri, 18 Dec 2026 19:52:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>💥Ростов під атакою БПЛА</title>
+      <link>https://www.mandarinai.lt/post/103804</link>
+      <description>💥Ростов під атакою БПЛА</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-12-18_20-40-03.mp4" length="207034" type="video/mp4"/>
+      <pubDate>Fri, 18 Dec 2026 20:40:03 +0000</pubDate>
     </item>
   </channel>
 </rss>
