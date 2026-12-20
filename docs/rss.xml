@@ -6,21 +6,7 @@
     <description>Naujienų kanalą pristato www.mandarinai.lt</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 19:47:30 +0000</lastBuildDate>
-    <item>
-      <title>❗️ Ракет було близько десятка,</title>
-      <link>https://www.mandarinai.lt/post/103868</link>
-      <description>❗️ Ракет було близько десятка, летіли кожні 15 хвилин, - звіт керченки</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/20_12_2026_Керчь_Утро#крым_#керчь_#крымскиймост_#danger_#сво.mp4" length="9294970" type="video/mp4"/>
-      <pubDate>Sun, 20 Dec 2026 13:02:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Міноборони рф вперше повідомил</title>
-      <link>https://www.mandarinai.lt/post/103869</link>
-      <description>Міноборони рф вперше повідомило про удари українськими балістичними ракетами по Москві. Пропагандист запитав про них, і представник радіотехнічних військ рф проговорився про такі атаки в ефірі. «Агентство» публікує крамольний сюжет, поки його не видалили з мережі. Йшлося про модифіковані ракети, зроблені ще в СРСР, які нібито вдалося перехопити. Коли саме сталася атака, військовий не уточнив.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/terminal-video.mp4" length="8245406" type="video/mp4"/>
-      <pubDate>Sun, 20 Dec 2026 13:11:52 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sun, 20 Dec 2026 23:03:38 +0000</lastBuildDate>
     <item>
       <title>❗️ СБУ публікує стислий звіт щ</title>
       <link>https://www.mandarinai.lt/post/103870</link>
@@ -101,6 +87,28 @@
 Сумніви щодо надійності Вашингтона як розвідувального партнера також висловила Канада</description>
       <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-12-20_18-51-11.jpg" length="169607" type="image/jpeg"/>
       <pubDate>Sun, 20 Dec 2026 18:51:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>Макрон має намір максимально п</title>
+      <link>https://www.mandarinai.lt/post/103881</link>
+      <description>Макрон має намір максимально посилити військову підтримку України до кінця свого президентського терміну, побоюючись зміни курсу Парижа після виборів у наступному році, - Le Journal du Dimanche.
+
+Французький президент вже підтвердив поставку Україні 24 ракет Aster та додаткових винищувачів Mirage 2000. Готуються і нові заходи підтримки.
+
+Видання проводить паралелі з адміністрацією Байдена, яка виділила Україні майже 6 мільярдів доларів за три тижні до інавгурації Трампа. У французькому Міністерстві закордонних справ побоюються повторення американського сценарію, оскільки лідери президентських рейтингів критично висловлювалися про підтримку Києва.</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-12-20_19-57-31.jpg" length="42371" type="image/jpeg"/>
+      <pubDate>Sun, 20 Dec 2026 19:57:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>😳Нова модель ШІ GPT прочитала </title>
+      <link>https://www.mandarinai.lt/post/103883</link>
+      <description>😳Нова модель ШІ GPT прочитала по губах, про що шепотілися Трамп і Меланія за обіднім столом 
+
+Меланія: Як довго мені ще доведеться посміхатися твоїм новим друзям?
+Трамп: Стільки, скільки треба. Виконуй свою роботу й не зірви мені угоду на мільярд.
+Меланія: Тоді доплачуй.</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-12-20_23-03-14.mp4" length="531491" type="video/mp4"/>
+      <pubDate>Sun, 20 Dec 2026 23:03:14 +0000</pubDate>
     </item>
   </channel>
 </rss>
