@@ -6,32 +6,7 @@
     <description>Naujienų kanalą pristato www.mandarinai.lt</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 20:28:24 +0000</lastBuildDate>
-    <item>
-      <title>😡У Києві люди руками посували </title>
-      <link>https://www.mandarinai.lt/post/104013</link>
-      <description>😡У Києві люди руками посували автівки, щоб рятувальники змогли під'їхати до будівлі міжнародної організації, у якій почалася пожежа внаслідок удару російського дрона.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-12-23_16-37-10.mp4" length="5510787" type="video/mp4"/>
-      <pubDate>Wed, 23 Dec 2026 16:37:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡️росіяни спробували прорватис</title>
-      <link>https://www.mandarinai.lt/post/104015</link>
-      <description>⚡️росіяни спробували прорватися в бік Запоріжжя: Сили оборони відбили механізований штурм поблизу Новоданилівки на Оріхівському напрямку, – DeepState.
-
-За попередньою інформацією військового медика з «Азовсталі» Асана Ісенаджиєва, до наступу росіяни залучили близько 30 танків, 10 бойових броньованих машин із піхотою та іншу техніку.
-
-Сили оборони зупинили наступ. За даними DeepState, уражено щонайменше вісім бойових броньованих машин противника.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-12-23_17-25-45.jpg" length="120075" type="image/jpeg"/>
-      <pubDate>Wed, 23 Dec 2026 17:25:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>❗️ В Костянтинівці 100-а ОМБР </title>
-      <link>https://www.mandarinai.lt/post/104017</link>
-      <description>❗️ В Костянтинівці 100-а ОМБР епічно підсмажила укриття окупантів і нагадала, що не варто брехати в доповідях про те, що місто нібито під російським контролем</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/готове1.mp4" length="19028530" type="video/mp4"/>
-      <pubDate>Wed, 23 Dec 2026 17:48:23 +0000</pubDate>
-    </item>
+    <lastBuildDate>Thu, 24 Dec 2026 00:40:51 +0000</lastBuildDate>
     <item>
       <title>⚡️ Мегаштурм в Запорізькій обл</title>
       <link>https://www.mandarinai.lt/post/104018</link>
@@ -107,6 +82,20 @@
 Такі дрони можна назвати аналогами «шахедів», вони здатні нести до 50 кг бойового навантаження на відстань до 600 км.</description>
       <enclosure url="https://storage.googleapis.com/telegram-media-storage/-4676039099615283371.mp4" length="410353" type="video/mp4"/>
       <pubDate>Wed, 23 Dec 2026 20:09:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Компанія «Fire Point» показала</title>
+      <link>https://www.mandarinai.lt/post/104028</link>
+      <description>Компанія «Fire Point» показала, як виглядає дешевша альтернатива американським ATACMS, балістична ракета «FP-7» з дальністю до 300 км.</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/64225674554856125.mp4" length="10586198" type="video/mp4"/>
+      <pubDate>Wed, 23 Dec 2026 20:47:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Так проживали свої останні сек</title>
+      <link>https://www.mandarinai.lt/post/104029</link>
+      <description>Так проживали свої останні секунди ті російські окупанти, кого відправили сьогодні штурмувати Малу Токмачку і Оріхів, - полк безпілотних систем «Рейд»</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/-2829150161650882867.mp4" length="248185" type="video/mp4"/>
+      <pubDate>Wed, 23 Dec 2026 20:56:58 +0000</pubDate>
     </item>
   </channel>
 </rss>
