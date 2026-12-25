@@ -6,27 +6,7 @@
     <description>Naujienų kanalą pristato www.mandarinai.lt</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 00:31:57 +0000</lastBuildDate>
-    <item>
-      <title>🇫🇷Лідерка президентських перег</title>
-      <link>https://www.mandarinai.lt/post/104047</link>
-      <description>🇫🇷Лідерка президентських перегонів у Франції прокремлівська Марін Ле Пен вперше наїхала на росіян - вона публічно засудила російський удар по офісу Червоного Хреста в Києві
-
-У публікації в X вона засудила атаку російського дрона та підкреслила необхідність захищати гуманітарних працівників та їхні об'єкти.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-12-24_15-09-30.jpg" length="76400" type="image/jpeg"/>
-      <pubDate>Thu, 24 Dec 2026 15:09:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>👌У Києві після вчорашнього влу</title>
-      <link>https://www.mandarinai.lt/post/104049</link>
-      <description>👌У Києві після вчорашнього влучання частково відкрили рух Подільсько-Воскресенським мостом
-
-Рух транспорту з правого на лівий берег був дозволений. 
-
-При цьому рух з лівого на правий берег все ще перекрито.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-12-24_16-46-18.mp4" length="740993" type="video/mp4"/>
-      <pubDate>Thu, 24 Dec 2026 16:46:18 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 25 Dec 2026 06:59:27 +0000</lastBuildDate>
     <item>
       <title>👀 Не бійтеся відчиняти двері к</title>
       <link>https://www.mandarinai.lt/post/104051</link>
@@ -103,6 +83,31 @@
 Зірка піднялась в повітря завдяки колаборації бійців Сил безпілотних систем ЗСУ та платформи «Культурні сили».</description>
       <enclosure url="https://storage.googleapis.com/telegram-media-storage/-5133746566841495466.mp4" length="7194360" type="video/mp4"/>
       <pubDate>Thu, 24 Dec 2026 21:18:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Журналіст: Якими будуть наслід</title>
+      <link>https://www.mandarinai.lt/post/104064</link>
+      <description>Журналіст: Якими будуть наслідки, якщо в Україні буде порушено режим припинення вогню?
+
+Трамп: Сподіваюся, його не буде порушено.</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-12-25_06-06-29.mp4" length="2059038" type="video/mp4"/>
+      <pubDate>Fri, 25 Dec 2026 06:06:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>⚡️Бензин і дизель за добу поде</title>
+      <link>https://www.mandarinai.lt/post/104065</link>
+      <description>⚡️Бензин і дизель за добу подешевшали одразу на 5 грн/л
+
+Середня ціна А-95 – 74,81 грн/л, найнижча – 70,20 грн/л.</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-12-25_06-07-54.jpg" length="74141" type="image/jpeg"/>
+      <pubDate>Fri, 25 Dec 2026 06:07:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>🤬 Попри оголошене перемир’я, р</title>
+      <link>https://www.mandarinai.lt/post/104067</link>
+      <description>🤬 Попри оголошене перемир’я, росіяни за добу запустили 4033 дрони-камікадзе та здійснили 665 обстрілів, — Генштаб</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-12-25_06-40-48.mp4" length="6708126" type="video/mp4"/>
+      <pubDate>Fri, 25 Dec 2026 06:40:48 +0000</pubDate>
     </item>
   </channel>
 </rss>
