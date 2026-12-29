@@ -6,14 +6,7 @@
     <description>Naujienų kanalą pristato www.mandarinai.lt</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 20:58:46 +0000</lastBuildDate>
-    <item>
-      <title>⚡️  У Києві через російську ат</title>
-      <link>https://www.mandarinai.lt/post/104176</link>
-      <description>⚡️  У Києві через російську атаку пошкоджено ТЦ Silver Breeze та житлову новобудову</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-12-28_10-53-54.mp4" length="1086132" type="video/mp4"/>
-      <pubDate>Mon, 28 Dec 2026 10:53:54 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 29 Dec 2026 03:33:52 +0000</lastBuildDate>
     <item>
       <title>🤡Фіцо приїхав на уклін до путі</title>
       <link>https://www.mandarinai.lt/post/104177</link>
@@ -117,6 +110,19 @@
 Після зустрічі з путіним у москві він заявив, що той підтримав цю ініціативу, яка має допомогти знизити напруженість і запобігти масштабному конфлікту.</description>
       <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-12-28_20-23-09.jpg" length="63306" type="image/jpeg"/>
       <pubDate>Mon, 28 Dec 2026 20:23:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>🔴«Лідери світу, будь ласка, зу</title>
+      <link>https://www.mandarinai.lt/post/104191</link>
+      <description>🔴«Лідери світу, будь ласка, зупиніть війну. Світу потрібен мир»: Кріштіану Роналду звернувся до світових лідерів
+
+Португальський футболіст закликав лідерів держав об’єднатися у 2027 році та покласти край війнам. За його словами, люди в різних країнах живуть у постійній тривозі та невизначеності.
+
+Я сподіваюся, що у 2027 році великі лідери зберуться разом і ухвалять рішення, бо людям потрібен мир, потрібно радіти життю, жити добре, особливо молодому поколінню, — сказав Роналду.
+
+Футболіст також додав, що понад усе бажає миру.</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-12-28_21-21-27.mp4" length="4330242" type="video/mp4"/>
+      <pubDate>Mon, 28 Dec 2026 21:21:27 +0000</pubDate>
     </item>
   </channel>
 </rss>
