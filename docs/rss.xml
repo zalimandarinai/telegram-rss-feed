@@ -6,20 +6,12 @@
     <description>Naujienų kanalą pristato www.mandarinai.lt</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 01:57:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:04:32 +0000</lastBuildDate>
     <item>
       <title>🔥ВМС ЗСУ знищили руснявий вини</title>
-      <link>https://www.mandarinai.lt/post/104308</link>
+      <link>https://www.mandarinai.lt/post/0</link>
       <description>🔥ВМС ЗСУ знищили руснявий винищувач Су-34</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-12-30_16-53-40.jpg" length="47635" type="image/jpeg"/>
       <pubDate>Wed, 30 Dec 2026 16:53:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Запуски балістичних ракет укра</title>
-      <link>https://www.mandarinai.lt/post/104309</link>
-      <description>Запуски балістичних ракет українського виробництва показала 19-а бригада «Свята Варвара»</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/9078096005499112123.mp4" length="2765650" type="video/mp4"/>
-      <pubDate>Wed, 30 Dec 2026 17:08:15 +0000</pubDate>
     </item>
     <item>
       <title>🎁 Забирай новий MacBook, Айфон</title>
@@ -76,6 +68,12 @@
 Після того Анкара, ймовірно, отримає 6 винищувачів F-35, за які вже заплатила.</description>
       <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2026-12-30_21-01-33.jpg" length="51277" type="image/jpeg"/>
       <pubDate>Wed, 30 Dec 2026 21:01:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>💬 «Кількість полонених, повірт</title>
+      <link>https://www.mandarinai.lt/post/104323</link>
+      <description>💬 «Кількість полонених, повірте, чимала», - командир 129-ої ОВМБР про те, скільки російських окупантів вдалось захопити під час операції «Ведмежий капкан»</description>
+      <pubDate>Thu, 31 Dec 2026 08:33:29 +0000</pubDate>
     </item>
   </channel>
 </rss>
