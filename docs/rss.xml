@@ -6,68 +6,84 @@
     <description>Naujienų kanalą pristato www.mandarinai.lt</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 11:38:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 19:02:26 +0000</lastBuildDate>
     <item>
-      <title>Зеленський привітав українців </title>
-      <link>https://www.mandarinai.lt/post/104365</link>
-      <description>Зеленський привітав українців із Новим роком.</description>
-      <pubDate>Thu, 31 Dec 2026 21:57:24 +0000</pubDate>
+      <title>DeepState: У 2026 році росіяни</title>
+      <link>https://www.mandarinai.lt/post/104381</link>
+      <description>DeepState: У 2026 році росіяни окупували 846 км², у 5,1 раза менше, ніж у 2025-му. 
+
+Темпи різко впали: у першому півріччі 770 км², у другому лише 76 км² (проти 2503 км² за друге півріччя 2025-го, тобто в 33 рази менше).
+
+За таких темпів повне захоплення Донеччини триватиме приблизно до 2042 року.</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2027-01-01_12-21-59.jpg" length="96975" type="image/jpeg"/>
+      <pubDate>Fri, 01 Jan 2027 12:21:59 +0000</pubDate>
     </item>
     <item>
-      <title>⚡️ Українські балістичні ракет</title>
-      <link>https://www.mandarinai.lt/post/104367</link>
-      <description>⚡️ Українські балістичні ракети, які щойно показали у зверненні Зеленського</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/-9220175304514025991.mp4" length="679981" type="video/mp4"/>
-      <pubDate>Thu, 31 Dec 2026 21:59:15 +0000</pubDate>
+      <title>Двоє російських офіцерів лікві</title>
+      <link>https://www.mandarinai.lt/post/104382</link>
+      <description>Двоє російських офіцерів ліквідували приблизно роту власних солдатів, - хоча, можливо, кількість знищених ними військових значно більше. 
+
+Але «обнуляли» вони росіян не тому, що працювали на Україну, а тому, що привласнювали зарплати підлеглих.
+
+Московський суд виніс вирок командирам підрозділів 272-го мотострілецького полку Геннадію Казакову та Павлу Гудочкіну за масові вбивства товаришів по службі. 
+
+Казакова визнали винним у 62 злочинах, Гудочкіна — у 41. Слідство довело причетність офіцерів до вбивства 59 військових, із яких вдалося знайти та впізнати лише 38. 
+
+Проте, згідно з колективною скаргою 272-го полку, поданою у 2025 році до прокуратури Московського військового округу, члени угруповання «обнулили» близько 300 військових — довести змогли лише 59.</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2027-01-01_13-12-22.jpg" length="90553" type="image/jpeg"/>
+      <pubDate>Fri, 01 Jan 2027 13:12:22 +0000</pubDate>
     </item>
     <item>
-      <title>Новий рік у Києві, Львові і Кр</title>
-      <link>https://www.mandarinai.lt/post/104371</link>
-      <description>Новий рік у Києві, Львові і Краматорську</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2026-12-31_23-16-38.mp4" length="2119890" type="video/mp4"/>
-      <pubDate>Thu, 31 Dec 2026 23:16:38 +0000</pubDate>
+      <title>У Києві на Позняках стався виб</title>
+      <link>https://www.mandarinai.lt/post/104384</link>
+      <description>У Києві на Позняках стався вибух гранати: троє постраждалих
+ㅤ
+Унаслідок вибуху травмувалися троє чоловіків. Усіх їх доправили до лікарні.</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2027-01-01_14-14-04.mp4" length="484751" type="video/mp4"/>
+      <pubDate>Fri, 01 Jan 2027 14:14:04 +0000</pubDate>
     </item>
     <item>
-      <title>⚡️США в новорічну ніч вирішили</title>
-      <link>https://www.mandarinai.lt/post/104374</link>
-      <description>⚡️США в новорічну ніч вирішили бомбити Іран, поки з 3-го січня не запрацював новий Конгрес, - місцеві іранські ЗМІ
+      <title>🔥Так сьогодні виглядає залізни</title>
+      <link>https://www.mandarinai.lt/post/104388</link>
+      <description>🔥Так сьогодні виглядає залізнична арка Кримського мосту після комбінованих ударів Сил оборони
 
-Пальне, схоже, знову підскочить.
-
-Іран відповів, що розпочне війну на всьому Близькому Сході.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/5365878338428475348.mp4" length="729525" type="video/mp4"/>
-      <pubDate>Fri, 01 Jan 2027 00:05:26 +0000</pubDate>
+На кадрах видно значні пошкодження та деформації конструкцій.</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/Крымский_мост_1_января_2027_года_Проехали_по_временному_маршруту.mp4" length="12612761" type="video/mp4"/>
+      <pubDate>Fri, 01 Jan 2027 15:15:29 +0000</pubDate>
     </item>
     <item>
-      <title>Загинули троє людей через поже</title>
-      <link>https://www.mandarinai.lt/post/104377</link>
-      <description>Загинули троє людей через пожежу в багатоповерхівці Києва, серед них — двоє дітей
-
-Трагедія сталася в Дарницькому районі, горіла квартира на 26-му поверсі. Що стало причиною поки невідомо.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2027-01-01_08-51-19.jpg" length="66321" type="image/jpeg"/>
-      <pubDate>Fri, 01 Jan 2027 08:51:19 +0000</pubDate>
+      <title>У Львові розпочався марш, прис</title>
+      <link>https://www.mandarinai.lt/post/104390</link>
+      <description>У Львові розпочався марш, присвячений 118-й річниці від дня народження Степана Бандери.</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2027-01-01_15-32-35.mp4" length="1378206" type="video/mp4"/>
+      <pubDate>Fri, 01 Jan 2027 15:32:35 +0000</pubDate>
     </item>
     <item>
-      <title>Валуйки,  Бєлгородська область</title>
-      <link>https://www.mandarinai.lt/post/104379</link>
-      <description>Валуйки,  Бєлгородська область - результати СВО</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/#валуйки #белгородскаяобласть.mp4" length="15263929" type="video/mp4"/>
-      <pubDate>Fri, 01 Jan 2027 08:55:33 +0000</pubDate>
+      <title>⚡️ Після того, як російські уд</title>
+      <link>https://www.mandarinai.lt/post/104391</link>
+      <description>⚡️ Після того, як російські удари знищили 10 заводів на території України, програму з розробки балістичних ракет було призупинено, - «Fire Point» про те, чому загальмувала програма</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/1483019952405737836.mp4" length="4457163" type="video/mp4"/>
+      <pubDate>Fri, 01 Jan 2027 16:24:59 +0000</pubDate>
     </item>
     <item>
-      <title>⚡️ В Миколаєві 19-річна барист</title>
-      <link>https://www.mandarinai.lt/post/104380</link>
-      <description>⚡️ В Миколаєві 19-річна бариста планувала труїти українських військових на замовлення російських спецслужб, - СБУ затримала її
+      <title>❗️ Ворожі FPV-дрони на захисни</title>
+      <link>https://www.mandarinai.lt/post/104393</link>
+      <description>❗️ Ворожі FPV-дрони на захисних сітках над вулицями Словʼянська замість новорічних прикрас
 
-▫️ Дівчина виконувала завдання одразу двох російських кураторів.
+🎥 o_chopenko/«Instagram»</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/AQNcMmFnCzSD8mi_UPLAhO8elJNiJhmX5tFqlCnLQJaYNmHFXjjNw67S_QDsmQHXv9jKi.mp4" length="6250848" type="video/mp4"/>
+      <pubDate>Fri, 01 Jan 2027 18:28:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>📹 Окупанти інсценували порятун</title>
+      <link>https://www.mandarinai.lt/post/104394</link>
+      <description>📹 Окупанти інсценували порятунок «пораненого», щоб звинуватити Україну в порушенні режиму припинення, — ДШВ ЗСУ
 
-▫️ На їхнє замовлення бариста спочатку підпалила автомобіль бійця ССО.
+На відео російські військові тягнуть чоловіка на спині кілька десятків метрів, потім він самостійно піднімається, знімає маскувальний халат і власними ногами продовжує рух з рештою росіян.
 
-▫️ Наступним завданням було підсипати хімічну отруту в напої військових, які робили замовлення в її кав’ярні. 
-
-▫️ Теоретично жертвою міг стати кожен клієнт у тактичному одязі.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2027-01-01_10-57-00.jpg" length="100278" type="image/jpeg"/>
-      <pubDate>Fri, 01 Jan 2027 10:57:00 +0000</pubDate>
+У 80-й бригаді заявили, що не обстрілювали росіян, назвавши відео черговою спробою інсценувати докази проти України.</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/4219220877221245350.mp4" length="10875342" type="video/mp4"/>
+      <pubDate>Fri, 01 Jan 2027 18:48:33 +0000</pubDate>
     </item>
   </channel>
 </rss>
