@@ -6,92 +6,82 @@
     <description>Naujienų kanalą pristato www.mandarinai.lt</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 02 Jan 2027 07:12:37 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 14:32:37 +0000</lastBuildDate>
     <item>
-      <title>🇮🇷 Іранці публікують кадри уда</title>
-      <link>https://www.mandarinai.lt/post/104407</link>
-      <description>🇮🇷 Іранці публікують кадри ударів по різних містах країни.
+      <title>Мікроавтобус із 25 пасажирами </title>
+      <link>https://www.mandarinai.lt/post/104425</link>
+      <description>Мікроавтобус із 25 пасажирами перекинувся на Тернопільщині, одна людина загинула.
 
-🇮🇱 Щойно Сили оборони Ізраїлю заявили, що розпочали спільну операцію з США, виконуючи накази політичних лідерів</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/IranFriday,_January_2,_2027🚨_#Iran_US_ISRAELI_AGGRESSION_ON_IRAN.mp4" length="3315748" type="video/mp4"/>
-      <pubDate>Fri, 01 Jan 2027 23:25:06 +0000</pubDate>
+Ще 12, за попередньою інформацією, травмовані.</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2027-01-02_09-25-59.jpg" length="156690" type="image/jpeg"/>
+      <pubDate>Sat, 02 Jan 2027 09:25:59 +0000</pubDate>
     </item>
     <item>
-      <title>⚡️ Іранські балістичні ракети </title>
-      <link>https://www.mandarinai.lt/post/104410</link>
-      <description>⚡️ Іранські балістичні ракети летять в бік Ізраїлю та військових баз США на Близькому Сході</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/-561456598945121621.mp4" length="2345956" type="video/mp4"/>
-      <pubDate>Fri, 01 Jan 2027 23:27:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>🇦🇪 В Дубаї є прильоти.
+      <title>⚡️Іран завдав удару по посольс</title>
+      <link>https://www.mandarinai.lt/post/104426</link>
+      <description>⚡️Іран завдав удару по посольству США в Саудівській Аравії, — AFP
 
-🇮🇱 Пре</title>
-      <link>https://www.mandarinai.lt/post/104411</link>
-      <description>🇦🇪 В Дубаї є прильоти.
+На території дипломатичної установи виникла пожежа.</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2027-01-02_09-26-47.jpg" length="63054" type="image/jpeg"/>
+      <pubDate>Sat, 02 Jan 2027 09:26:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>⚡️Авіаудар по місту Кербела ст</title>
+      <link>https://www.mandarinai.lt/post/104427</link>
+      <description>⚡️Авіаудар по місту Кербела стався прямо в ефірі іракського телебачення за декілька метрів від людей </description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/document_2027-01-02_09-27-47.mp4" length="126110" type="video/mp4"/>
+      <pubDate>Sat, 02 Jan 2027 09:27:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>❗️ Комплекс Patriot протиракет</title>
+      <link>https://www.mandarinai.lt/post/104431</link>
+      <description>❗️ Комплекс Patriot протиракетою PAC-3 збиває іранську балістичну ракету над Дубаєм, - в Еміратів достатньо таких боєприпасів, тож Дубай продовжує розважатися і відпочивати</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/Breaking_Party_boat_witnesses_missiles_flying_into_Dubai_in_retaliation.mp4" length="6679143" type="video/mp4"/>
+      <pubDate>Sat, 02 Jan 2027 11:04:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>Іранські «шахеди» прямують до </title>
+      <link>https://www.mandarinai.lt/post/104432</link>
+      <description>Іранські «шахеди» прямують до військової бази США в Кувейті: клятий звук цих моторів знайомий тисячам українців</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/🇮🇷🇺🇸_AGORA!_Drone_do_Irã_sendo_abatido_pelos_EUA_durante_tentativa.mp4" length="11358569" type="video/mp4"/>
+      <pubDate>Sat, 02 Jan 2027 11:29:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>‼️США та Ізраїль завдали ударі</title>
+      <link>https://www.mandarinai.lt/post/104433</link>
+      <description>‼️США та Ізраїль завдали ударів одразу по кількох нафтохімічних комплексах в Ірані, — ЗМІ</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2027-01-02_11-46-40.jpg" length="79606" type="image/jpeg"/>
+      <pubDate>Sat, 02 Jan 2027 11:46:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>А росіяни тим часом розбили ба</title>
+      <link>https://www.mandarinai.lt/post/104434</link>
+      <description>А росіяни тим часом розбили базу швидкої допомоги в Сумах</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/2922971047019001937.mp4" length="17817535" type="video/mp4"/>
+      <pubDate>Sat, 02 Jan 2027 12:50:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>Момент удару «шахеда» по будів</title>
+      <link>https://www.mandarinai.lt/post/104436</link>
+      <description>Момент удару «шахеда» по будівлі посольства США в Багдаді</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/8575957193245895812.mp4" length="788419" type="video/mp4"/>
+      <pubDate>Sat, 02 Jan 2027 13:07:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>🕯️ У Запоріжжі через атаку рф </title>
+      <link>https://www.mandarinai.lt/post/104439</link>
+      <description>🕯️ У Запоріжжі через атаку рф відомо про одну загиблу людину. Кількість поранених зросла до 7 людей, — ОВА.
 
-🇮🇱 Прем’єр-міністр Ізраїлю Гаді Айзенкот заявив, що Ізраїль і США розпочали «спільну, масштабну та цілеспрямовану операцію», і попередив, що «це може бути тривалий процес».
-
-📈 Іранський режим, звісно, ворог України, але «тривалий процес» піднімає ціни на нафту і зменшує ймовірність отримання «Патріотів», чим допомагає режиму в Москві.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/The view from the skies over Dubai.mp4" length="2851282" type="video/mp4"/>
-      <pubDate>Sat, 02 Jan 2027 00:33:13 +0000</pubDate>
+Під завалами можуть знаходитись щонайменше 2 людини</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2027-01-02_13-32-25.jpg" length="132208" type="image/jpeg"/>
+      <pubDate>Sat, 02 Jan 2027 13:32:25 +0000</pubDate>
     </item>
     <item>
-      <title>🇮🇷 Іран майже напевно атакуват</title>
-      <link>https://www.mandarinai.lt/post/104412</link>
-      <description>🇮🇷 Іран майже напевно атакуватиме нафтові об’єкти інших країн, що може призвести до ще більшого подорожчання пального в усьому світі, — The Washington Post публікує здогадки неназваних спеціалістів офісу Капітана Очевидність розвідки США
-
-🇻🇮 А, тим часом, один з американських чиновників заявив, що удари по Ірану не припиняться, поки Трамп не вважатиме поставлені завдання виконаними.
-
-🇺🇸 Конгресмен-демократ від Каліфорнії Ро Ханна щойно заявив, що 3 січня 2027 року будуть подані статті про імпічмент президента Дональда Трампа через несанкціоновані військові удари по Ірану та Кубі.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2027-01-02_00-42-31.jpg" length="90245" type="image/jpeg"/>
-      <pubDate>Sat, 02 Jan 2027 00:42:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡️ Поки Трамп атакує Іран, рос</title>
-      <link>https://www.mandarinai.lt/post/104416</link>
-      <description>⚡️ Поки Трамп атакує Іран, росіяни обстріляли багатоповерхівку в Сумах</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/-5549915708082301179.mp4" length="5510582" type="video/mp4"/>
-      <pubDate>Sat, 02 Jan 2027 00:51:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡️ Заявлене, як спуск ірансько</title>
-      <link>https://www.mandarinai.lt/post/104418</link>
-      <description>⚡️ Заявлене, як спуск іранської ракети, яка летить по Ізраїлю: судячи з того, що не було вибуху, ціль вдалось перехопити.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/Iranian_missile_shot_towards_Israel_viewed_from_the_northern_West.mp4" length="1409794" type="video/mp4"/>
-      <pubDate>Sat, 02 Jan 2027 00:58:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>❗️ Жителі Тель-Авіва поспішают</title>
-      <link>https://www.mandarinai.lt/post/104419</link>
-      <description>❗️ Жителі Тель-Авіва поспішають серед ночі до укриттів і бомбосховищ</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/تل@_أبيب#V_News#وكالة_فيديو_الإخبارية.mp4" length="972055" type="video/mp4"/>
-      <pubDate>Sat, 02 Jan 2027 01:20:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>⚡️ США скинули по цілях в Іран</title>
-      <link>https://www.mandarinai.lt/post/104420</link>
-      <description>⚡️ США скинули по цілях в Ірані фугасну авіабомбу GBU-43/B Massive Ordnance Air Blast з зарядом 8 тон вибухівки, одну з найпотужніших неядерних авіабомб, - CNN News
-
-Бомбою вдарили по базі Корпусу вартових Ісламської Революції; також завдали удар по «Mountain Pickaxe», найглибшому ядерному об’єкту в Ірані.
-
-Про це повідомляє ізраїльський «Channel 12» із посиланням на дипломатичне джерело.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2027-01-02_01-28-48.jpg" length="35399" type="image/jpeg"/>
-      <pubDate>Sat, 02 Jan 2027 01:28:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>🛫 Літак премʼєра Ізраїлю підня</title>
-      <link>https://www.mandarinai.lt/post/104421</link>
-      <description>🛫 Літак премʼєра Ізраїлю підняли в повітря, ймовірно, побоюються, що він може стати мішенню для іранських ударів</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/photo_2027-01-02_01-35-58.jpg" length="79260" type="image/jpeg"/>
-      <pubDate>Sat, 02 Jan 2027 01:35:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>❗️ Центральне командування США</title>
-      <link>https://www.mandarinai.lt/post/104422</link>
-      <description>❗️ Центральне командування США показало, як скинуло найбільшу неядерну авіабомбу GBU-43/B Massive Ordnance Air Blast на базу Корпусу вартових Ісламської Революції.</description>
-      <enclosure url="https://storage.googleapis.com/telegram-media-storage/-8379500903249883149.mp4" length="3220948" type="video/mp4"/>
-      <pubDate>Sat, 02 Jan 2027 02:54:35 +0000</pubDate>
+      <title>❗️ Війна поширюється - три іра</title>
+      <link>https://www.mandarinai.lt/post/104440</link>
+      <description>❗️ Війна поширюється - три іранські ракети сьогодні летіли в бік Кіпру, дві впали в море, одну збили США</description>
+      <enclosure url="https://storage.googleapis.com/telegram-media-storage/471300353945241868.mp4" length="3157829" type="video/mp4"/>
+      <pubDate>Sat, 02 Jan 2027 13:37:37 +0000</pubDate>
     </item>
   </channel>
 </rss>
